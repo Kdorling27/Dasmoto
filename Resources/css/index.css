@@ -1,0 +1,54 @@
+
+.title {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 100px;
+    font-weight: 700;
+    text-align: center;
+    color: khaki;
+    background-image: url(https://content.codecademy.com/courses/freelance-1/unit-2/pattern.jpeg?_gl=1*4oi383*_gcl_aw*R0NMLjE3NTU5NDIxOTYuQ2owS0NRand6YVhGQmhEbEFSSXNBRlB2LXUtanR3cDhEV0FLWnVKRTdqaDBoNzhzaTkwQUlRTTdXTGU0bk5VQWhSVkNYRXpnRDY5LVdMTWFBa3poRUFMd193Y0I.*_gcl_au*MzU0MTUxNy4xNzU1OTQyMTk2*_ga*ODUxNzY3MDI5MS4xNzU1OTQyMTcz*_ga_3LRZM6TM9L*czE3NTc0NjE4NDUkbzM2JGcxJHQxNzU3NDYyMTUwJGo1OCRsMCRoMA..);
+}
+
+.brush-title {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    background-color: mediumspringgreen;
+}
+
+.hacksaw,
+  .art-frames,
+    .finnish {
+    font-weight: 700;
+    font-size: 20px;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.brush-description,
+  .frame-description,
+    .paint-description {
+    font-size: 18px;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.brush-price,
+  .frame-price,
+    .paint-price {
+    color: blue;
+}
+
+.frame-title {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    background-color: lightcoral;
+}
+
+.paint-title {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    background-color: skyblue;
+}
